@@ -30,8 +30,7 @@
         <ul>
             <li><a href="#inicio">Inicio</a></li>
             <li><a href="#productos">Productos</a></li>
-            <li><a href="#sobre nosotros">Sobre nosotros</a></li>
-            <li><a href="#oferta">Oferta</a></li>
+            <li><a href="#reseñas">Reseñas</a></li>
             <li><a href="#contacto">Contacto</a></li>
 
         </ul>
@@ -51,6 +50,7 @@
 
 
 <!--============= SECCIÓN DEL HERO ===============-->
+<section id="inicio"></section>
 <section class="intro" aria-labelledby="intro-title">
       <p class="intro-eyebrow">BIENVENIDOS A VALIRIO </p>
       <h1 class="intro-title" id="intro-title">DULCES.<br><span>RECUERDOS</span></h1>
@@ -58,7 +58,7 @@
     </section>
 
     <!-- ======= AQUI VAMOS A COLOCAR EL VIDEO -->
-     <!-- Galería principal: un video y dos imágenes -->
+     <!-- Galería principal: tres videos  -->
     <section class="gallery" id="galeria" aria-label="Galería principal">
 
 
@@ -99,22 +99,15 @@
       </article>
 
 
-      <!--  video 2-->
+      <!--  Hero foto 1-->
+
       <article class="media-card">
         <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
-         <video
-          class="media-card media-card-video"
-          data-hover-video
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          poster="IMG/giro 2.mp4"
-          aria-label="Video de presentación">
-          <source src="IMG/giro 2.mp4" type="video/mp4">
-          Tu navegador no puede reproducir este video.
-        </video>
-
+        <img
+          class="media-card_media media-card_image"
+          src="IMG/GIRO FOTO 1.jpg"
+          alt="Foto representa chica con labial"
+          loading="lazy">
 
         <!-- Capa oscura que permite leer el texto sobre el video -->
         <div class="media-card__shade" aria-hidden="true"></div>
@@ -137,23 +130,14 @@
       </article>
 
 
-      <!--  Video 3-->
-      <article class="media-card">
+      <!--  hero foto 2-->
+             <article class="media-card">
         <!-- Reemplaza proyectos.jpg por el nombre de tu fotografía. -->
-        <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
-         <video
-          class="media-card media-card-video"
-          data-hover-video
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          poster="IMG/giro 3.mp4"
-          aria-label="Video de presentación">
-          <source src="IMG/giro 3.mp4" type="video/mp4">
-          Tu navegador no puede reproducir este video.
-        </video>
-
+        <img
+          class="media-card_media media-card_image"
+          src="IMG/GIRO FOTO 2.jpg"
+          alt="Foto representa jeans con producto"
+          loading="lazy">
 
         <!-- Capa oscura que permite leer el texto sobre el video -->
         <div class="media-card__shade" aria-hidden="true"></div>
@@ -194,20 +178,20 @@
               <h3>Tiramisu italiano</h3>
               <p class="price">$60 MXN</p>
               <p class="description">Nuestro best seller, Tiramisu elaborado con productos orgánicos y de alta calidad </p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-tiramisu')">Ver producto</button>
             </div>
           </article>
 
-          <!-- PRODUCTO 2 - TARTAS-->
+          <!-- PRODUCTO 2 - VOLCANO-->
 
            <article class="product-card reveal">
             <img src="IMG/foto 2.jpg" alt="DESCRIPCIÓN">
             <div class="product-body">
-              <span class="tag">Favorito</span>
-              <h3>Tartas de frutas</h3>
+              <span class="tag">Temporada</span>
+              <h3>Volcano</h3>
               <p class="price">$55 MXN</p>
-              <p class="description">Tartas de frutas frescas y deliciosas cosechadas sin pesticidas y horneadas con productos organicos .</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <p class="description">Delicioso volcán de chocolate con una textura suave y esponjosa por fuera y un irresistible centro de chocolate fundido que se derrite en cada bocado.</p> </p>
+              <button type="button" class="btn card" onclick="openModal('modal-volcano')">Ver producto</button>
             </div>
           </article>
 
@@ -216,13 +200,52 @@
            <article class="product-card reveal">
             <img src="IMG/foto 3.jpg" alt="Carlota de limón, elaborada con galletas, crema de limón y merengue.">
             <div class="product-body">
-              <span class="tag">Favorito</span>
+              <span class="tag">Sabor Diferente</span>
               <h3>Carlota de limón</h3>
               <p class="price">$50 MXN</p>
-              <p class="description">Nuestra deliciosa Carlota de limón, elaborada con ingredientes naturales y de alta calidad.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <p class="description">Postre refrescante preparado con una cremosa mezcla de limón, capas de galleta y un toque cítrico irresistible.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-carlota')">Ver producto</button>
             </div>
           </article>
+
+                  <!-- PRODUCTO 4 - CROISSANT-->
+
+           <article class="product-card reveal">
+            <img src="IMG/foto 4.jpg" alt="Carlota de limón, elaborada con galletas, crema de limón y merengue.">
+            <div class="product-body">
+              <span class="tag">Especialidad</span>
+              <h3>Croissant</h3>
+              <p class="price">$35 MXN</p>
+              <p class="description">Croissant artesanal de textura crujiente por fuera y suave por dentro, elaborado con masa hojaldrada y mantequilla de calidad.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-croissant')">Ver producto</button>
+            </div>
+          </article>
+
+        <!-- PRODUCTO 5 - PASTEL RED VELVET -->
+          <article class="product-card reveal">
+            <img src="IMG/foto 5.jpg" alt="Tonos de la belleza">
+            <div class="product-body">
+              <span class="tag">Pateles</span>
+              <h3>Pastel Red velvet Individual</h3>
+              <p class="price">$60 MXN</p>
+              <p class="description">Esponjoso pastel Red Velvet con su característico color rojo, delicadas notas de cacao y un delicioso betún cremoso de queso.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-pasteles')">Ver producto</button>
+            </div>
+          </article>
+
+                  <!-- PRODUCTO 6 - TARTAS DE FRUTAS-->
+          <article class="product-card reveal">
+            <img src="IMG/foto 6.jpg" alt="Tonos de la belleza">
+            <div class="product-body">
+              <span class="tag">Tartas</span>
+              <h3>Tartas de frutas</h3>
+              <p class="price">$40 MXN</p>
+              <p class="description">Pequeñas tartas artesanales con una base crujiente, relleno cremoso y una selección de frutas frescas.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Tartas')">Ver producto</button>
+            </div>
+          </article>
+
+
 
 
           </div>
@@ -274,6 +297,7 @@
            <main> </main>
 
 
+           <section id="reseñas" class="reviews"></section>
            <section class="testimonials">
       <div class="container">
         <div class="section-heading reveal">
@@ -359,14 +383,150 @@
     </section>
 
 
-
-
 <!--======== ESTE ES EL FOOTER =========-->
  <!-- Pie de página -->
   <footer class="site-footer">
     <p>© <span id="current-year"></span> Valirio. Todos los derechos reservados.</p>
-    <a href="#inicio">Volver arriba ↑</a>
+    <a href="#inicio" id="volverArriba">Volver arriba ↑</a>
   </footer>
+
+<!--======== MODAL PARA LOS PRODUCTO 1 ==========-->
+  <div id="modal-tiramisu" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-tiramisu-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="IMG/foto 1.jpg" alt="Caja de regalo rosa con chocolates y listón.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-tiramisu')"><i data-lucide="x"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <h2 id="modal-tiramisu-title">Tiramisu Italiano</h2>
+        <p class="price">$60 MXN</p>
+        <p>Nuestro delicioso tiramisú italiano, preparado con capas de suave crema de mascarpone, café espresso y bizcocho ligeramente humedecido. Un postre cremoso con el auténtico sabor de Italia.</p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Tarjeta de autenticidad</li>
+          <li>Decoración Especial</li>
+          <li>Mix de productos</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir la Caja Abrazo. ¿Me ayudan a personalizarla?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+<!--======== MODAL PARA LOS PRODUCTO 2 ==========-->
+  <div id="modal-volcano" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-volcano-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="IMG/foto 2.jpg" alt="Caja de regalo rosa con chocolates y listón.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-volcano')"><i data-lucide="x"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <h2 id="modal-volcano-title">Volcano de Chocolate</h2>
+        <p class="price">$55 MXN</p>
+        <p>Delicioso volcán de chocolate con una textura suave y esponjosa por fuera y un irresistible centro de chocolate fundido que se derrite en cada bocado. Decorado con frutos rojos frescos y un toque de cacao, es el postre perfecto para los amantes del chocolate.</p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Frutos rojos adicionales </li>
+          <li>Relleno </li>
+          <li>Toppings</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir la Caja Abrazo. ¿Me ayudan a personalizarla?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!--======== MODAL PARA LOS PRODUCTO 3 ==========-->
+  <div id="modal-carlota" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-carlota-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="IMG/foto 3.jpg" alt="Caja de regalo rosa con chocolates y listón.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-carlota')"><i data-lucide="x"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <h2 id="modal-carlota-title">Carlota de Limón</h2>
+        <p class="price">$50 MXN</p>
+        <p>Disfruta de nuestra refrescante Carlota de limón, preparada con una mezcla cremosa de limón y capas de galleta. El equilibrio perfecto entre dulzura y un toque cítrico.</p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Decoración especial</li>
+          <li>Tarjeta de regalo</li>
+          <li>Mix de productos</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir la Caja Abrazo. ¿Me ayudan a personalizarla?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+<!--======== MODAL PARA LOS PRODUCTO 4 ==========-->
+  <div id="modal-croissant" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-croissant-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="IMG/foto 4.jpg" alt="Caja de regalo rosa con chocolates y listón.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-croissant')"><i data-lucide="x"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <h2 id="modal-croissant-title">Croissants</h2>
+        <p class="price">$35 MXN</p>
+        <p>Delicioso croissant elaborado con masa hojaldrada y mantequilla, con una textura doradita y crujiente por fuera y suave por dentro. Ideal para acompañar tu café favorito.</p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Relleno de tu elección</li>
+          <li>Decoración especial</li>
+          <li>Mix de productos</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir la Caja Abrazo. ¿Me ayudan a personalizarla?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+<!--======== MODAL PARA LOS PRODUCTO 5 ==========-->
+  <div id="modal-pasteles" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-pasteles-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="IMG/foto 5.jpg" alt="Paquete de diferentes productos.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-pasteles')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-pasteles-title">Pastel Red Velvet Individual</h2>
+        <p class="price">$60 MXN</p>
+        <p>Esponjoso pastel Red Velvet con su característico color rojo, delicadas notas de cacao y un delicioso betún cremoso de queso.</p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Tarjeta de autenticidad</li>
+          <li>Decoración de Frutos rojos</li>
+          <li>Productos Orgánicos</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir el pastel Red Velvet Individual. ¿Me ayudan a personalizarlo?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+<!--======== MODAL PARA LOS PRODUCTO 6 ==========-->
+  <div id="modal-Tartas" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Tartas-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="IMG/foto 6.jpg" alt="Paquete de diferentes productos.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Tartas')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Tartas-title">Tartas</h2>
+        <p class="price">$40 MXN</p>
+        <p>Esponjoso pastel Red Velvet con su característico color rojo, delicadas notas de cacao y un delicioso betún cremoso de queso.</p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Tarjeta de autenticidad</li>
+          <li>Decoración de Frutos rojos</li>
+          <li>Productos Orgánicos</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir las tartas. ¿Me ayudan a personalizarlas?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+
 
 <script src="JS/script.js">
 </script>

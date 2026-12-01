@@ -1,13 +1,14 @@
-//inicializador de los iconos de lucide//
+// inicializador para los iconos de lucide //
+
 document.addEventListener("DOMContentLoaded", () => {
   // inicializar íconos de Lucide
   if (window.lucide) {
     lucide.createIcons();
   }});
 
+  // reproducir video
 
-// reproducir videos de hero//
-// Selecciona todas las tarjetas que contienen un video.
+  // Selecciona todas las tarjetas que contienen un video.
 const videoCards = document.querySelectorAll('[data-video-card]');
 
 
@@ -144,3 +145,37 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+// Botón volver arriba
+document.getElementById("volverArriba").addEventListener("click", function(e) {
+    e.preventDefault();
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+// Abre el modal de un producto y bloquea el scroll del fondo//
+let lastFocusedElement = null; // elemento con foco antes de abrir un modal
+let currentSlide = 0;
+
+function openModal(id) {
+  lastFocusedElement = document.activeElement;
+  const modal = document.getElementById(id);
+  modal.classList.add("is-open");
+  document.body.style.overflow = "hidden";
+  const closeButton = modal.querySelector(".modal-close");
+  if (closeButton) closeButton.focus();
+}
+
+
+/**
+ * Cierra el modal de un producto y devuelve el foco al elemento anterior.
+ */
+function closeModal(id) {
+  const modal = document.getElementById(id);
+  modal.classList.remove("is-open");
+  document.body.style.overflow = "";
+  if (lastFocusedElement) lastFocusedElement.focus();
+}
